@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: radial-gradient(circle, #01064b, #031159);
+    font-family: Arial, sans-serif;
+}
+
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+/* 💙 TEXTO DENTRO DEL CORAZÓN */
+.mensaje {
+    position: fixed;
+    top: 50%;                     /* CENTRO vertical */
+    left: 50%;
+    transform: translate(-50%, -50%); /* centro perfecto */
+    text-align: center;
+    font-size: 45px;
+    color: white;
+    z-index: 10;                 /* 👈 clave: encima del canvas */
+    pointer-events: none;        /* no interfiere con animación */
+    text-shadow: 0 0 20px #0f2a6b;
+}
